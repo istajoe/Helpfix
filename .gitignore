@@ -54,5 +54,5 @@ pip-wheel-metadata/
 backend/config.py
 backend/database.py
 backend/db_init.py
-backend/
+
 
