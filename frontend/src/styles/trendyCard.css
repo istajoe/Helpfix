@@ -1,0 +1,64 @@
+.trending-section {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.background-card {
+  background-color: #d0e8ff; /* light blue background */
+  width: 100%;
+  max-width: 1000px;
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.image-card {
+  background-image: url('../assets/images/handyman-service.png');
+  background-size: cover;
+  background-position: center;
+  width: 80%; /* smaller than full width to show background edges */
+  min-height: 300px;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 3rem; /* space for overlay card */
+}
+
+.overlay-card {
+  background-color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  max-width: 30%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  position: absolute;
+  top: 50px; /* overlay on top of image card */
+  left: -50px;
+  text-align: center;
+}
+
+.overlay-card p {
+  margin: 0.5rem 0;
+}
+
+.trending-text {
+  font-weight: bold;
+  color: #007bff;
+}
+
+@media (max-width: 768px) {
+  .image-card {
+    width: 100%;
+    min-height: 250px;
+    padding-top: 2rem;
+  }
+
+  .overlay-card {
+    top: -20px;
+    padding: 0.8rem 1rem;
+  }
+}

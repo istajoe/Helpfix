@@ -1,0 +1,58 @@
+# --- Node / React ---
+node_modules/
+build/
+dist/
+.cache/
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# --- Python / FastAPI ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+instance/
+.env
+venv/
+.env.backup
+.env.dev
+env/
+.venv/
+*secrets*
+*credentials*
+
+# --- PostgreSQL / Database files ---
+*.db
+*.db-journal
+*.sqlite
+*.sql
+pgdata/
+*.pgsql
+
+# --- OS / Editor / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.vscode/*
+.idea/
+*.swp
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Backend artifacts ---
+*.egg-info/
+*.pytest_cache/
+pip-wheel-metadata/
+
+# Backend config
+backend/config.py
+backend/database.py
+backend/db_init.py
+backend/
+

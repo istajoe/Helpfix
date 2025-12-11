@@ -1,0 +1,77 @@
+.hiw-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 40px;
+}
+
+.hiw-card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 30px;
+  max-width: 520px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.hiw-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #102a12;
+  margin-bottom: 40px;
+}
+
+.hiw-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.hiw-step {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.hiw-number {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #102a12;
+}
+
+.hiw-text {
+  font-size: 20px;
+  color: #1c1c1c;
+  line-height: 1.4;
+  max-width: 340px;
+}
+
+.hiw-image img {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 950px) {
+  .hiw-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hiw-step {
+    justify-content: center;
+  }
+
+  .hiw-image img {
+    width: 100%;
+    max-width: 450px;
+  }
+}

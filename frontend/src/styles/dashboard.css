@@ -1,0 +1,153 @@
+/* ---------------------- */
+/*   NAVBAR               */
+/* ---------------------- */
+.navbar-member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #007bff;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar-member .navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar-member ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-member ul li a,
+.navbar-member ul li button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar-member ul li button:hover,
+.navbar-member ul li a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------------- */
+/*   DASHBOARD CONTAINER   */
+/* ---------------------- */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 160px auto 40px auto; /* push below navbar */
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.dashboard-container p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ---------------------- */
+/*   QUICK STATS CARDS     */
+/* ---------------------- */
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-card {
+  background: #f1f6ff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  width: 180px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.25s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+}
+
+.dashboard-card h3 {
+  font-size: 1rem;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* ---------------------- */
+/*   ACTION BUTTONS        */
+/* ---------------------- */
+.dashboard-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dashboard-actions button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.dashboard-actions button:hover {
+  background: #0066d6;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,123,255,0.3);
+}
+
+/* ---------------------- */
+/*   RESPONSIVE DESIGN     */
+/* ---------------------- */
+@media (max-width: 768px) {
+  .dashboard-container {
+    margin: 140px 20px 40px 20px;
+    padding: 30px;
+  }
+
+  .dashboard-cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-actions button {
+    width: 100%;
+  }
+}

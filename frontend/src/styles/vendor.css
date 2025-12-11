@@ -1,0 +1,132 @@
+
+/* -------------------- Container -------------------- */
+.vendor-list-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #f8f9fa; /* light gray background */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* -------------------- Headings -------------------- */
+.vendor-list-container h2 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+/* -------------------- Form -------------------- */
+.vendor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.vendor-form label {
+  font-weight: 500;
+  color: #34495e;
+}
+
+.vendor-form input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.vendor-form input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.vendor-form button {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.vendor-form button:hover {
+  background-color: #2980b9;
+}
+
+.vendor-form .error {
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+.vendor-form .success {
+  color: #27ae60;
+  font-weight: 500;
+}
+
+/* -------------------- Vendor List -------------------- */
+.vendor-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.vendor-list li {
+  padding: 0.8rem 1rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.vendor-list li strong {
+  color: #2c3e50;
+}
+
+.vendor-list li button {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #e67e22;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.vendor-list li button:hover {
+  background-color: #d35400;
+}
+
+.vendor-list li button:first-of-type {
+  background-color: #3498db;
+}
+
+.vendor-list li button:first-of-type:hover {
+  background-color: #2980b9;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 600px) {
+  .vendor-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vendor-list li button {
+    margin: 0.3rem 0 0 0;
+  }
+}

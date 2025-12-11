@@ -1,0 +1,90 @@
+/* Overall section */
+.guarantee-section {
+  padding: 4rem 1rem;
+  background-color: #f8fafc; /* subtle gray background */
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+
+/* Wrapper to limit width */
+.guarantee-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Title */
+.guarantee-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #1e293b; /* slate-800 */
+}
+
+.guarantee-title span {
+  color: #2563eb; /* blue-600 */
+}
+
+/* Grid */
+.guarantee-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* Card */
+.guarantee-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.guarantee-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon wrapper */
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.4rem auto;
+  border-radius: 50%;
+  background-color: #2563eb; /* blue */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+}
+
+/* Title inside the card */
+.feature-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+/* Description text */
+.feature-desc {
+  color: #64748b; /* slate-500 */
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 90%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .guarantee-title {
+    font-size: 2rem;
+  }
+
+  .icon-wrapper {
+    width: 60px;
+    height: 60px;
+    font-size: 1.7rem;
+  }
+}
